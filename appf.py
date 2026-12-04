@@ -3,7 +3,7 @@ import json
 import streamlit as st
 import streamlit.components.v1 as components
 
-st.set_page_config(page_title="For Mommy OuOu", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="For You, Mommy OuOu", layout="wide", initial_sidebar_state="collapsed")
 
 # ------------------------------------------------------------------ poems
 # One dict per poem, shown in this order. Each triple-quoted block is a stanza.
@@ -135,7 +135,7 @@ PAGE_HTML = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>For You</title>
+<title>For You, Mommy OuOu</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
@@ -151,6 +151,7 @@ PAGE_HTML = r"""<!DOCTYPE html>
     cursor:pointer;transition:opacity 1.1s ease;user-select:none;-webkit-tap-highlight-color:transparent;
     background:radial-gradient(ellipse at center,rgba(0,0,0,.62) 0%,rgba(0,0,0,.22) 50%,transparent 78%)}
   #cover h1{font-family:'Great Vibes','Brush Script MT',cursive;font-weight:400;margin:0;line-height:1.1;
+    text-align:center;padding:0 16px;
     font-size:clamp(3.6rem,12vw,7.5rem);color:#fdeef2;
     text-shadow:0 0 34px rgba(0,0,0,.95),0 0 24px rgba(240,122,152,.6)}
   #cover .tap{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;letter-spacing:.32em;
@@ -208,7 +209,7 @@ PAGE_HTML = r"""<!DOCTYPE html>
 <canvas id="gl"></canvas>
 <div id="veil"></div>
 <div id="cover" role="button" tabindex="0" aria-label="Open">
-  <h1>For you</h1>
+  <h1>For you Mommy OuOu</h1>
   <div class="tap">tap to open</div>
 </div>
 <div id="book" aria-live="polite">
