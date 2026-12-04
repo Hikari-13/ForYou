@@ -3,7 +3,7 @@ import json
 import streamlit as st
 import streamlit.components.v1 as components
 
-st.set_page_config(page_title="For You", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="For Mommy OuOu", layout="wide", initial_sidebar_state="collapsed")
 
 # ------------------------------------------------------------------ poems
 # One dict per poem, shown in this order. Each triple-quoted block is a stanza.
